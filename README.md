@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hola, soy Román  
 
-<!--
-**Roojalifi/Roojalifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de **Análisis de Sistemas**  
+💻 Apasionado por el desarrollo de software  
+📱 Aprendiendo **desarrollo iOS**  
+🤖 Interesado en la integración de **IA** en aplicaciones  e implementado al mundo audiovisual
+🌍 Desde Argentina  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías en aprendizaje  
+- Git & GitHub  
+- Fundamentos de programación y algoritmos  
+
+---
+
+## 📈 Objetivo
+Seguir creciendo como desarrollador, contribuir con proyectos  y aplicar tecnología para resolver problemas reales.
+
+---
+
+## 📫 Cómo contactarme
+- ✉️ [romanjalifi@gmail.com]
+  
+---
+⭐️ *Gracias por visitar mi perfil!*
